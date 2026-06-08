@@ -42,5 +42,5 @@ The application includes sample stock data for:
 
 This project demonstrates fundamental Python concepts such as data structures, loops, conditionals, string manipulation, and basic financial calculations. It is an excellent beginner-friendly project for understanding how portfolio management systems work.
 
-
+Created by Khush Shah as a part of the CodeALpha intership.
 
